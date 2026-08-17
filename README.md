@@ -19,7 +19,7 @@ Copy and run these commands in your terminal to set up and start the app locally
 
 ```bash
 # Clone the repository
-git clone [https://github.com/YOUR_GITHUB_USERNAME/autodata-ml-studio.git](https://github.com/YOUR_GITHUB_USERNAME/autodata-ml-studio.git)
+git clone [https://github.com/rameshkampalle/autodata-ml-studio.git](https://github.com/rameshkampalle/autodata-ml-studio.git)
 cd autodata-ml-studio
 
 # Install required packages
